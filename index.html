@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArabEduHub | منصة تعليمية عربية للمصادر والشروحات والاختبارات</title>
+<meta name="description" content="ArabEduHub مبادرة تعليمية عربية تجمع المصادر والشروحات والاختبارات في مكان واحد لدعم التعلم في العالم العربي.">
+<meta name="theme-color" content="#0b2545">
+<link rel="canonical" href="https://arabeduhub.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="ArabEduHub">
+<meta property="og:title" content="ArabEduHub | التعليم والمعرفة للجميع، أينما كنت">
+<meta property="og:description" content="منصة تعليمية عربية تجمع المصادر والشروحات والاختبارات في مكان واحد.">
+<meta property="og:url" content="https://arabeduhub.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b2545'/%3E%3Cpath d='M4 13l12-6 12 6-12 6z' fill='%2313a8b8'/%3E%3Cpath d='M9 17v5c4 3 10 3 14 0v-5' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+:root{--navy:#0b2545;--navy2:#13315c;--cyan:#13a8b8;--bg:#fff;--soft:#f3f5f8;--card:#fff;--text:#14213d;--muted:#56637a;--line:#dde3ec;--accent-text:#0a7885;--r:14px;--max:1160px;
+--font:"Segoe UI","Noto Naskh Arabic","Noto Sans Arabic",Tahoma,"Geeza Pro",Arial,sans-serif}
+:root[data-theme=dark]{--bg:#0a1424;--soft:#0f1d33;--card:#13233d;--text:#e8eef8;--muted:#a3b1c8;--line:#24385a;--accent-text:#4fd3e0;--navy:#0b2545}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.85;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:auto;padding:0 20px}
+.sr{position:absolute;inset-inline-start:-9999px}
+.skip:focus{inset-inline-start:12px;top:8px;background:#fff;color:#000;padding:8px 14px;z-index:99;border-radius:8px}
+svg.i{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.3rem;letter-spacing:.2px;direction:ltr;margin-inline-end:auto}
+.logo b{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--navy);color:var(--cyan)}
+.logo b svg{width:22px;height:22px}
+.logo span em{font-style:normal;color:var(--accent-text)}
+nav ul{list-style:none;display:flex;gap:2px;padding:0}
+nav a{display:block;padding:8px 11px;border-radius:8px;text-decoration:none;font-size:.95rem;color:var(--muted);font-weight:600}
+nav a:hover,nav a.on{color:var(--text);background:var(--soft)}
+.ibtn{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:10px;cursor:pointer}
+.ibtn:hover{border-color:var(--cyan)}
+#menuBtn{display:none}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font:inherit;font-weight:700;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn.p{background:var(--cyan);color:#04202a}
+.btn.p:hover{background:#2cc0d0}
+.btn.s{border-color:rgba(255,255,255,.45);color:#fff}
+.btn.s:hover{background:rgba(255,255,255,.1)}
+.btn.o{border-color:var(--line);color:var(--text);background:var(--card)}
+.btn.o:hover{border-color:var(--cyan)}
+.btn:active{transform:translateY(1px)}
+/* hero */
+.hero{background:var(--navy);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
+.hero h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.35;font-weight:800;margin-bottom:18px}
+.hero p{color:#c3d0e6;max-width:34em;font-size:1.1rem;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.note{margin-top:22px;font-size:.9rem;color:#8fa3c4}
+#hub{width:100%;max-width:420px;margin:auto;display:block;animation:fade .9s ease both}
+#hub .ln{stroke:#2a4a7a;stroke-width:1.5;stroke-dasharray:4 5}
+#hub .nd{fill:#13315c;stroke:#2a6fa0;stroke-width:1.5}
+#hub .nd.live{fill:#13a8b8}
+#hub text{fill:#c3d0e6;font-size:12px;font-family:var(--font);text-anchor:middle}
+#hub .ic{stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@keyframes fade{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+/* sections */
+section.sec{padding:76px 0}
+section.sec.alt{background:var(--soft)}
+.head{max-width:44em;margin-bottom:36px}
+.head h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.4;margin-bottom:8px;color:var(--text)}
+.head p{color:var(--muted)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:1.15rem;line-height:1.5}
+.card h3 small{display:block;font-size:.82rem;color:var(--muted);font-weight:500;direction:ltr;text-align:start}
+.card p{color:var(--muted);font-size:.95rem;flex:1}
+.ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--navy);color:var(--cyan)}
+.ico svg{width:24px;height:24px}
+.card.sub:hover{border-color:var(--cyan)}
+.badge{align-self:flex-start;font-size:.78rem;font-weight:700;padding:2px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.badge.live{background:#dff6f8;color:#075a65;border-color:#9edde4}
+.tools{display:flex;gap:12px;margin-bottom:22px;flex-wrap:wrap}
+.search{flex:1;min-width:240px;position:relative}
+.search svg{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search input{width:100%;padding:12px 44px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font:inherit}
+.empty{padding:28px;border:1.5px dashed var(--line);border-radius:var(--r);color:var(--muted);text-align:center}
+/* countries */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.chip{padding:9px 18px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-weight:600;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+:root[data-theme=dark] .chip[aria-pressed=true]{background:var(--cyan);border-color:var(--cyan);color:#04202a}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.panel h3{margin-bottom:6px}
+.panel ul{padding-inline-start:20px;color:var(--muted)}
+/* split */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.list{list-style:none;padding:0;display:grid;gap:10px}
+.list li{display:flex;gap:10px;align-items:flex-start;color:var(--muted)}
+.list svg{color:var(--accent-text);margin-top:6px}
+.tag{display:inline-block;margin:4px 0 4px 8px;padding:6px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:.92rem}
+.band{background:var(--navy);color:#fff;border-radius:18px;padding:36px;margin-top:8px}
+.band h3{font-size:1.4rem;margin-bottom:8px}
+.band p{color:#c3d0e6;margin-bottom:18px}
+.band .tag{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#e8eef8}
+/* contact */
+.contact a.card{text-decoration:none;color:inherit}
+.contact a.card:hover{border-color:var(--cyan)}
+.contact .go{color:var(--accent-text);font-weight:700;font-size:.9rem;display:flex;gap:6px;align-items:center}
+/* footer */
+footer{background:var(--navy);color:#c3d0e6;padding:56px 0 28px;font-size:.95rem}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;margin-bottom:10px;font-size:1rem}
+footer ul{list-style:none;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .logo{color:#fff;margin-bottom:10px}
+.copy{border-top:1px solid #1f3a66;margin-top:34px;padding-top:18px;font-size:.88rem;color:#8fa3c4}
+@media(max-width:900px){
+ #menuBtn{display:grid}
+ nav{position:absolute;inset-inline:0;top:68px;background:var(--bg);border-bottom:1px solid var(--line);display:none;padding:10px 20px 16px}
+ nav.open{display:block}
+ nav ul{flex-direction:column}
+ .hero .wrap,.two,footer .cols{grid-template-columns:1fr}
+ .hero .wrap{padding-top:44px;padding-bottom:44px}
+ #hub{max-width:320px}
+ section.sec{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="sr skip" href="#main">تخطَّ إلى المحتوى الرئيسي</a>
+
+<header class="top">
+ <div class="wrap bar">
+  <a class="logo" href="#home" aria-label="ArabEduHub — الصفحة الرئيسية"><b data-i="cap"></b><span>Arab<em>Edu</em>Hub</span></a>
+  <nav id="nav" aria-label="التنقل الرئيسي">
+   <ul>
+    <li><a href="#home">الرئيسية</a></li>
+    <li><a href="#subjects">المواد</a></li>
+    <li><a href="#countries">الدول والمناهج</a></li>
+    <li><a href="#about">عن المبادرة</a></li>
+    <li><a href="#review">المراجعة الأكاديمية</a></li>
+    <li><a href="#partners">الشراكات</a></li>
+    <li><a href="#contact">تواصل معنا</a></li>
+   </ul>
+  </nav>
+  <button class="ibtn" id="themeBtn" type="button" aria-label="تبديل الوضع الداكن"></button>
+  <button class="ibtn" id="menuBtn" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav"></button>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+ <div class="wrap">
+  <div>
+   <h1>التعليم والمعرفة للجميع، أينما كنت.</h1>
+   <p>منصة تعليمية عربية تجمع المصادر والشروحات والاختبارات في مكان واحد، لتسهيل الوصول إلى المعرفة ودعم التعلم في العالم العربي.</p>
+   <div class="cta">
+    <a class="btn p" href="#subjects">اكتشف المواد التعليمية</a>
+    <a class="btn s" href="#about">تعرّف على المبادرة</a>
+   </div>
+   <p class="note">المنصة في مرحلة التأسيس. المواد المنشورة تظهر بوضوح، وما لم يُنشر بعد يحمل علامة «قريباً».</p>
+  </div>
+  <svg id="hub" viewBox="0 0 400 400" role="img" aria-label="رسم يوضح مركز ArabEduHub متصلاً بالمواد الدراسية"></svg>
+ </div>
+</section>
+
+<section class="sec" id="subjects">
+ <div class="wrap">
+  <div class="head"><h2>المواد التعليمية</h2><p>لكل مادة موقع ومستودع مستقل سيُربط هنا فور نشره.</p></div>
+  <div class="tools">
+   <div class="search"><span data-i="search"></span><input id="q" type="search" placeholder="ابحث عن مادة بالعربية أو الإنجليزية" aria-label="ابحث عن مادة"></div>
+   <button class="chip" id="onlyLive" type="button" aria-pressed="false">المتاح الآن فقط</button>
+  </div>
+  <div class="grid" id="subjectGrid" aria-live="polite"></div>
+ </div>
+</section>
+
+<section class="sec alt" id="countries">
+ <div class="wrap">
+  <div class="head"><h2>الدول والمناهج</h2><p>تتوفر المناهج بحسب المحتوى المنشور فعلياً. لا ندّعي دعم أي دولة قبل نشر محتواها.</p></div>
+  <div class="chips" id="chips" role="group" aria-label="اختر دولة"></div>
+  <div class="panel" id="countryPanel" aria-live="polite"></div>
+ </div>
+</section>
+
+<section class="sec" id="resources">
+ <div class="wrap">
+  <div class="head"><h2>أنواع المصادر</h2><p>هذه الأنواع المخطط لها. لن تُعرض على أنها متاحة إلا بعد نشر محتواها.</p></div>
+  <div class="grid" id="resGrid"></div>
+ </div>
+</section>
+
+<section class="sec alt" id="about">
+ <div class="wrap two">
+  <div class="head" style="margin:0"><h2>عن ArabEduHub</h2>
+   <p>مبادرة تعليمية عربية تهدف إلى تنظيم المصادر التعليمية وتقديمها للطلبة العرب بلغة واضحة وبصورة يسهل الوصول إليها، عبر الدول والمراحل والمناهج المختلفة.</p></div>
+  <ul class="list">
+   <li><span data-i="check"></span><span><b>الرسالة:</b> إتاحة محتوى تعليمي عربي منظّم وسهل الاستخدام.</span></li>
+   <li><span data-i="check"></span><span><b>الرؤية:</b> منصة تتسع تدريجياً لتشمل مواد ودولاً ومناهج متعددة.</span></li>
+   <li><span data-i="check"></span><span><b>التعلم الميسّر:</b> نلتزم بتقديم المحتوى بلغة عربية سليمة وتصميم يراعي إمكانية الوصول.</span></li>
+   <li><span data-i="check"></span><span><b>التقنية والذكاء الاصطناعي:</b> نستخدم أدوات الذكاء الاصطناعي للمساعدة في إعداد المحتوى، ولا نعدّها بديلاً عن المراجعة.</span></li>
+   <li><span data-i="check"></span><span><b>الدقة:</b> نسعى إلى مراجعة بشرية من معلمين ومتخصصين قبل اعتماد المحتوى.</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="sec" id="review">
+ <div class="wrap">
+  <div class="band">
+   <h3>برنامج المراجعة الأكاديمية</h3>
+   <p>نبني برنامجاً يتيح للمعلمين والمتخصصين المؤهلين مراجعة المحتوى قبل نشره. البرنامج قيد التأسيس، ولم يُعتمد فيه أي مراجع حتى الآن.</p>
+   <p style="margin-bottom:12px">يمكن أن تشمل المراجعة:</p>
+   <div style="margin-bottom:22px"><span class="tag">الدقة الرياضية</span><span class="tag">الصحة العلمية</span><span class="tag">وضوح الشرح</span><span class="tag">مواءمة المنهج</span><span class="tag">جودة التمارين</span></div>
+   <a class="btn p" data-mail="academic" data-subject="الانضمام إلى برنامج المراجعة الأكاديمية" href="#contact">انضم إلى برنامج المراجعة الأكاديمية</a>
+  </div>
+ </div>
+</section>
+
+<section class="sec alt" id="partners">
+ <div class="wrap two">
+  <div>
+   <div class="head"><h2>الشراكات والتعاون</h2><p>نسعى إلى التعاون مع جهات تشاركنا هدف تعليم عربي متاح للجميع.</p></div>
+   <a class="btn p" data-mail="partners" data-subject="مناقشة فرص التعاون مع ArabEduHub" href="#contact">ناقش فرص التعاون معنا</a>
+  </div>
+  <div class="grid" style="grid-template-columns:1fr 1fr">
+   <div class="card"><h3>نتعاون مع</h3><ul class="list"><li>شركات الذكاء الاصطناعي</li><li>المؤسسات التعليمية</li><li>المدارس ومراكز التعلم</li><li>المعلمين والمتخصصين</li><li>شركات التقنية</li><li>منظمات دعم التعليم</li></ul></div>
+   <div class="card"><h3>أشكال التعاون الممكنة</h3><ul class="list"><li>أرصدة واجهات الذكاء الاصطناعي</li><li>الدعم التقني</li><li>الرعاية التعليمية</li><li>البحث والتطوير</li><li>مراجعة المحتوى</li><li>تقنيات التعليم</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec contact" id="contact">
+ <div class="wrap">
+  <div class="head"><h2>تواصل معنا</h2><p>اختر الفئة المناسبة وسيُفتح بريدك لإرسال الرسالة. لا يوجد نموذج إرسال على هذا الموقع.</p></div>
+  <div class="grid" id="contactGrid"></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="cols">
+   <div><a class="logo" href="#home"><b data-i="cap"></b><span>Arab<em>Edu</em>Hub</span></a><p>مبادرة تعليمية عربية لتنظيم المصادر التعليمية وتيسير الوصول إليها.</p></div>
+   <div><h4>الموقع</h4><ul><li><a href="#subjects">المواد</a></li><li><a href="#countries">الدول والمناهج</a></li><li><a href="#about">عن المبادرة</a></li><li><a href="#review">المراجعة الأكاديمية</a></li></ul></div>
+   <div><h4>المواد</h4><ul id="footSubjects"></ul></div>
+   <div><h4>التعاون</h4><ul><li><a href="#partners">الشراكات</a></li><li><a href="#contact">تواصل معنا</a></li><li><a id="gh" href="#" target="_blank" rel="noopener">GitHub</a></li></ul></div>
+  </div>
+  <p class="copy">© <span id="yr"></span> ArabEduHub. جميع الحقوق محفوظة. المحتوى الذي يُنشر لاحقاً يخضع لسياسته الخاصة.</p>
+ </div>
+</footer>
+
+<script>
+/* ================= الإعدادات / CONFIG — عدّل هنا ================= */
+const CONFIG = {
+  github: "https://github.com/arabeduhub/arabeduhub.github.io",
+  // ضع البريد الحقيقي لكل فئة. إن تُرك فارغاً يُفتح قسم Issues في GitHub بدلاً منه.
+  emails: { general: "", academic: "", partners: "", support: "", teachers: "" }
+};
+
+/* ================= المواد / SUBJECTS — أضف مادة جديدة هنا =================
+   available:true فقط بعد نشر الموقع فعلياً */
+const SUBJECTS = [
+ {id:"math",ar:"الرياضيات",en:"Mathematics",icon:"math",url:"https://arabeduhub.github.io/Math/",available:false,desc:"شروحات وتمارين ومراجعات في الحساب والجبر والهندسة وغيرها."},
+ {id:"physics",ar:"الفيزياء",en:"Physics",icon:"atom",url:"https://arabeduhub.github.io/Physics/",available:false,desc:"مفاهيم الفيزياء بشرح مبسّط وأمثلة تطبيقية."},
+ {id:"chemistry",ar:"الكيمياء",en:"Chemistry",icon:"flask",url:"https://arabeduhub.github.io/Chemistry/",available:false,desc:"من أساسيات المادة إلى التفاعلات الكيميائية بخطوات واضحة."},
+ {id:"biology",ar:"الأحياء",en:"Biology",icon:"leaf",url:"https://arabeduhub.github.io/Biology/",available:false,desc:"دراسة الكائنات الحية وأنظمتها بشروحات منظمة."},
+ {id:"arabic",ar:"اللغة العربية",en:"Arabic",icon:"book",url:"https://arabeduhub.github.io/Arabic/",available:false,desc:"النحو والصرف والأدب والتعبير ضمن محتوى منظم."},
+ {id:"english",ar:"اللغة الإنجليزية",en:"English",icon:"globe",url:"https://arabeduhub.github.io/English/",available:false,desc:"قواعد ومفردات ومهارات لغوية للناطقين بالعربية."},
+ {id:"cs",ar:"علوم الحاسوب",en:"Computer Science",icon:"code",url:"https://arabeduhub.github.io/Computer-Science/",available:false,desc:"أساسيات البرمجة والتفكير الحاسوبي بأسلوب عملي."}
+];
+
+/* ================= الدول والمناهج / COUNTRIES =================
+   curricula: أضف عناصر مثل {name:"...", stages:["..."], url:"..."} بعد نشر المحتوى */
+const COUNTRIES = [
+ {id:"ye",ar:"اليمن",curricula:[]},
+ {id:"eg",ar:"مصر",curricula:[]},
+ {id:"sa",ar:"المملكة العربية السعودية",curricula:[]},
+ {id:"ae",ar:"الإمارات العربية المتحدة",curricula:[]},
+ {id:"jo",ar:"الأردن",curricula:[]},
+ {id:"iq",ar:"العراق",curricula:[]},
+ {id:"other",ar:"دول عربية أخرى",curricula:[]}
+];
+
+const RESOURCES = [
+ {ar:"ملخصات الكتب المدرسية",icon:"doc",available:false,desc:"ملخصات مختصرة تتبع تنظيم المنهج."},
+ {ar:"شروحات الدروس",icon:"play",available:false,desc:"شرح مفصّل لكل درس بأمثلة."},
+ {ar:"اختبارات تفاعلية",icon:"quiz",available:false,desc:"أسئلة قصيرة مع تغذية راجعة فورية."},
+ {ar:"تمارين تطبيقية",icon:"pen",available:false,desc:"تمارين متدرجة لتثبيت المفاهيم."},
+ {ar:"مواد المراجعة",icon:"refresh",available:false,desc:"ملخصات ومراجعات قبل الامتحانات."}
+];
+
+const CONTACTS = [
+ {key:"general",ar:"استفسارات عامة",desc:"أسئلة عن المبادرة والمنصة."},
+ {key:"academic",ar:"التعاون الأكاديمي",desc:"مراجعة المحتوى والتعاون العلمي."},
+ {key:"partners",ar:"الشراكات المؤسسية",desc:"مؤسسات وشركات ومنظمات."},
+ {key:"support",ar:"الدعم التقني",desc:"مشكلات في الموقع أو الروابط."},
+ {key:"teachers",ar:"مشاركة المعلمين",desc:"المساهمة في إعداد المحتوى."}
+];
+
+/* ================= الأيقونات ================= */
+const P={
+ cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 3 9 3 12 0v-5"/>',
+ math:'<path d="M4 7h6M7 4v6M14 7h6M14 17h6M4 17l6-0M5 20l4-6"/>',
+ atom:'<circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/>',
+ flask:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/>',
+ leaf:'<path d="M11 20A7 7 0 0 1 4 13c0-6 7-9 16-9 0 9-3 16-9 16z"/><path d="M4 20c3-5 6-8 10-10"/>',
+ book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/>',
+ globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+ code:'<path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/>',
+ doc:'<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/>',
+ play:'<circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/>',
+ quiz:'<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>',
+ pen:'<path d="M12 20h9M16 4l4 4L8 20H4v-4z"/>',
+ refresh:'<path d="M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5"/>',
+ search:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/>',
+ check:'<path d="M5 12l5 5 9-10"/>',
+ moon:'<path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/>',
+ sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/>',
+ menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',
+ close:'<path d="M6 6l12 12M18 6L6 18"/>',
+ mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'
+};
+const ic=n=>'<svg class="i" viewBox="0 0 24 24" aria-hidden="true">'+P[n]+'</svg>';
+const $=s=>document.querySelector(s);
+function fillIcons(root=document){root.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=ic(e.dataset.i))}
+
+/* ================= الاتصال ================= */
+function contactHref(key,subject){
+  const m=CONFIG.emails[key];
+  if(m) return 'mailto:'+m+(subject?'?subject='+encodeURIComponent(subject):'');
+  return CONFIG.github+'/issues/new?title='+encodeURIComponent(subject||'تواصل');
+}
+function wireContact(a){
+  const h=contactHref(a.dataset.mail,a.dataset.subject);
+  a.href=h; if(h.startsWith('http')){a.target='_blank';a.rel='noopener'}
+}
+
+/* ================= المواد ================= */
+let liveOnly=false;
+function renderSubjects(){
+  const q=$('#q').value.trim().toLowerCase(), g=$('#subjectGrid');
+  const list=SUBJECTS.filter(s=>(!liveOnly||s.available)&&(!q||(s.ar+' '+s.en+' '+s.desc).toLowerCase().includes(q)));
+  if(!list.length){
+    g.innerHTML='<div class="empty" style="grid-column:1/-1">'+(liveOnly&&!q?'لا توجد مواد منشورة حتى الآن. أُطلقت المنصة حديثاً وتُضاف المواد تباعاً.':'لا توجد نتائج مطابقة لبحثك.')+'</div>';return;
+  }
+  g.innerHTML=list.map(s=>`<article class="card sub"><div class="ico">${ic(s.icon)}</div>
+   <h3>${s.ar}<small>${s.en}</small></h3>
+   <span class="badge ${s.available?'live':''}">${s.available?'متاح':'قريباً'}</span>
+   <p>${s.desc}</p>
+   ${s.available?`<a class="btn o" href="${s.url}">استكشف المادة</a>`:`<a class="btn o" href="#contact">شارك في بنائها</a>`}</article>`).join('');
+}
+$('#q').addEventListener('input',renderSubjects);
+$('#onlyLive').addEventListener('click',e=>{liveOnly=!liveOnly;e.currentTarget.setAttribute('aria-pressed',liveOnly);renderSubjects()});
+
+/* ================= الدول ================= */
+function showCountry(id){
+  const c=COUNTRIES.find(x=>x.id===id);
+  document.querySelectorAll('.chip[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===id));
+  $('#countryPanel').innerHTML=`<h3>${c.ar}</h3>`+(c.curricula.length
+   ?'<ul>'+c.curricula.map(k=>`<li>${k.url?`<a href="${k.url}">${k.name}</a>`:k.name}</li>`).join('')+'</ul>'
+   :'<p style="color:var(--muted)">لا توجد مناهج منشورة لهذه الدولة حتى الآن. إذا كنت معلماً أو جهة تعليمية وترغب في المساهمة، <a href="#contact" style="color:var(--accent-text);font-weight:700">تواصل معنا</a>.</p>');
+}
+$('#chips').innerHTML=COUNTRIES.map(c=>`<button type="button" class="chip" data-c="${c.id}" aria-pressed="false">${c.ar}</button>`).join('');
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)showCountry(b.dataset.c)});
+
+/* ================= باقي الأقسام ================= */
+$('#resGrid').innerHTML=RESOURCES.map(r=>`<article class="card"><div class="ico">${ic(r.icon)}</div><h3>${r.ar}</h3><span class="badge ${r.available?'live':''}">${r.available?'متاح':'قريباً'}</span><p>${r.desc}</p></article>`).join('');
+$('#contactGrid').innerHTML=CONTACTS.map(c=>`<a class="card" data-mail="${c.key}" data-subject="${c.ar}" href="#"><div class="ico">${ic('mail')}</div><h3>${c.ar}</h3><p>${c.desc}</p><span class="go">${CONFIG.emails[c.key]?CONFIG.emails[c.key]:'عبر GitHub Issues'}</span></a>`).join('');
+$('#footSubjects').innerHTML=SUBJECTS.map(s=>`<li><a href="#subjects">${s.ar}</a></li>`).join('');
+$('#gh').href=CONFIG.github; $('#yr').textContent=new Date().getFullYear();
+
+/* ================= رسم المركز في الواجهة ================= */
+(function(){
+  const svg=$('#hub'),cx=200,cy=200,R=140;let h='';
+  SUBJECTS.forEach((s,i)=>{
+    const a=-Math.PI/2-(2*Math.PI*i/SUBJECTS.length),x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);
+    h+=`<line class="ln" x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"/>`;
+    h+=`<circle class="nd ${s.available?'live':''}" cx="${x}" cy="${y}" r="27"/><g class="ic" transform="translate(${x-11},${y-11}) scale(.92)">${P[s.icon]}</g><text x="${x}" y="${y+44}">${s.ar}</text>`;
+  });
+  h+=`<circle cx="${cx}" cy="${cy}" r="46" fill="#13a8b8"/><g class="ic" stroke="#04202a" transform="translate(${cx-18},${cy-18}) scale(1.5)">${P.cap}</g>`;
+  svg.innerHTML=h;
+})();
+
+/* ================= السمة والقائمة ================= */
+const root=document.documentElement;
+function setTheme(t){
+  root.dataset.theme=t;
+  $('#themeBtn').innerHTML=ic(t==='dark'?'sun':'moon');
+  $('#themeBtn').setAttribute('aria-label',t==='dark'?'التبديل إلى الوضع الفاتح':'التبديل إلى الوضع الداكن');
+  document.querySelector('meta[name=theme-color]').content=t==='dark'?'#0a1424':'#0b2545';
+}
+let saved=null;try{saved=localStorage.getItem('aeh-theme')}catch(e){}
+setTheme(saved||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+$('#themeBtn').addEventListener('click',()=>{const t=root.dataset.theme==='dark'?'light':'dark';setTheme(t);try{localStorage.setItem('aeh-theme',t)}catch(e){}});
+
+const nav=$('#nav'),mb=$('#menuBtn');
+function setMenu(o){nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.innerHTML=ic(o?'close':'menu');mb.setAttribute('aria-label',o?'إغلاق القائمة':'فتح القائمة')}
+mb.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus()}});
+
+/* تمييز القسم الحالي */
+const links=[...nav.querySelectorAll('a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('main section[id]').forEach(s=>io.observe(s));
+
+fillIcons();setMenu(false);renderSubjects();showCountry('ye');
+document.querySelectorAll('[data-mail]').forEach(wireContact);
+</script>
+</body>
+</html>
