@@ -61,7 +61,7 @@ nav a:hover,nav a.on{color:var(--text);background:var(--soft)}
 #hub .ln{stroke:#2a4a7a;stroke-width:1.5;stroke-dasharray:4 5}
 #hub .nd{fill:#13315c;stroke:#2a6fa0;stroke-width:1.5}
 #hub .nd.live{fill:#13a8b8}
-#hub text{fill:#c3d0e6;font-size:12px;font-family:var(--font);text-anchor:middle}
+#hub text{fill:#c3d0e6;font-size:11.5px;font-family:var(--font);text-anchor:middle}
 #hub .ic{stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 @keyframes fade{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
 /* sections */
@@ -214,7 +214,7 @@ footer .logo{color:#fff;margin-bottom:10px}
    <p>نبني برنامجاً يتيح للمعلمين والمتخصصين المؤهلين مراجعة المحتوى قبل نشره. البرنامج قيد التأسيس، ولم يُعتمد فيه أي مراجع حتى الآن.</p>
    <p style="margin-bottom:12px">يمكن أن تشمل المراجعة:</p>
    <div style="margin-bottom:22px"><span class="tag">الدقة الرياضية</span><span class="tag">الصحة العلمية</span><span class="tag">وضوح الشرح</span><span class="tag">مواءمة المنهج</span><span class="tag">جودة التمارين</span></div>
-   <a class="btn p" data-mail="academic" data-subject="الانضمام إلى برنامج المراجعة الأكاديمية" href="#contact">انضم إلى برنامج المراجعة الأكاديمية</a>
+   <a class="btn p" data-mail="academic" data-subject="مراجعة أكاديمية | الانضمام إلى البرنامج" href="#contact">انضم إلى برنامج المراجعة الأكاديمية</a>
   </div>
  </div>
 </section>
@@ -223,7 +223,7 @@ footer .logo{color:#fff;margin-bottom:10px}
  <div class="wrap two">
   <div>
    <div class="head"><h2>الشراكات والتعاون</h2><p>نسعى إلى التعاون مع جهات تشاركنا هدف تعليم عربي متاح للجميع.</p></div>
-   <a class="btn p" data-mail="partners" data-subject="مناقشة فرص التعاون مع ArabEduHub" href="#contact">ناقش فرص التعاون معنا</a>
+   <a class="btn p" data-mail="partners" data-subject="شراكة وتعاون | مناقشة فرص التعاون" href="#contact">ناقش فرص التعاون معنا</a>
   </div>
   <div class="grid" style="grid-template-columns:1fr 1fr">
    <div class="card"><h3>نتعاون مع</h3><ul class="list"><li>شركات الذكاء الاصطناعي</li><li>المؤسسات التعليمية</li><li>المدارس ومراكز التعلم</li><li>المعلمين والمتخصصين</li><li>شركات التقنية</li><li>منظمات دعم التعليم</li></ul></div>
@@ -256,8 +256,15 @@ footer .logo{color:#fff;margin-bottom:10px}
 /* ================= الإعدادات / CONFIG — عدّل هنا ================= */
 const CONFIG = {
   github: "https://github.com/arabeduhub/arabeduhub.github.io",
-  // ضع البريد الحقيقي لكل فئة. إن تُرك فارغاً يُفتح قسم Issues في GitHub بدلاً منه.
-  emails: { general: "", academic: "", partners: "", support: "", teachers: "" }
+  // البريد الرسمي لكل فئة. يمكنك لاحقاً تخصيص بريد مختلف لكل فئة.
+  // إن تُرك أي بريد فارغاً يُفتح قسم Issues في GitHub بدلاً منه.
+  emails: {
+    general:  "arabeduhub@gmail.com",
+    academic: "arabeduhub@gmail.com",
+    partners: "arabeduhub@gmail.com",
+    support:  "arabeduhub@gmail.com",
+    teachers: "arabeduhub@gmail.com"
+  }
 };
 
 /* ================= المواد / SUBJECTS — أضف مادة جديدة هنا =================
@@ -295,11 +302,11 @@ const RESOURCES = [
 ];
 
 const CONTACTS = [
- {key:"general",ar:"استفسارات عامة",desc:"أسئلة عن المبادرة والمنصة."},
- {key:"academic",ar:"التعاون الأكاديمي",desc:"مراجعة المحتوى والتعاون العلمي."},
- {key:"partners",ar:"الشراكات المؤسسية",desc:"مؤسسات وشركات ومنظمات."},
- {key:"support",ar:"الدعم التقني",desc:"مشكلات في الموقع أو الروابط."},
- {key:"teachers",ar:"مشاركة المعلمين",desc:"المساهمة في إعداد المحتوى."}
+ {key:"general",ar:"استفسارات عامة",subject:"استفسار عام | ArabEduHub",desc:"أسئلة عن المبادرة والمنصة."},
+ {key:"academic",ar:"التعاون الأكاديمي",subject:"مراجعة أكاديمية | ArabEduHub",desc:"مراجعة المحتوى والتعاون العلمي."},
+ {key:"partners",ar:"الشراكات المؤسسية",subject:"شراكة وتعاون | ArabEduHub",desc:"مؤسسات وشركات ومنظمات."},
+ {key:"support",ar:"الدعم التقني",subject:"دعم تقني | ArabEduHub",desc:"مشكلات في الموقع أو الروابط."},
+ {key:"teachers",ar:"مشاركة المعلمين",subject:"مشاركة معلم | ArabEduHub",desc:"المساهمة في إعداد المحتوى."}
 ];
 
 /* ================= الأيقونات ================= */
@@ -371,13 +378,13 @@ $('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if
 
 /* ================= باقي الأقسام ================= */
 $('#resGrid').innerHTML=RESOURCES.map(r=>`<article class="card"><div class="ico">${ic(r.icon)}</div><h3>${r.ar}</h3><span class="badge ${r.available?'live':''}">${r.available?'متاح':'قريباً'}</span><p>${r.desc}</p></article>`).join('');
-$('#contactGrid').innerHTML=CONTACTS.map(c=>`<a class="card" data-mail="${c.key}" data-subject="${c.ar}" href="#"><div class="ico">${ic('mail')}</div><h3>${c.ar}</h3><p>${c.desc}</p><span class="go">${CONFIG.emails[c.key]?CONFIG.emails[c.key]:'عبر GitHub Issues'}</span></a>`).join('');
+$('#contactGrid').innerHTML=CONTACTS.map(c=>`<a class="card" data-mail="${c.key}" data-subject="${c.subject}" href="#"><div class="ico">${ic('mail')}</div><h3>${c.ar}</h3><p>${c.desc}</p><span class="go">${CONFIG.emails[c.key]?CONFIG.emails[c.key]:'عبر GitHub Issues'}</span></a>`).join('');
 $('#footSubjects').innerHTML=SUBJECTS.map(s=>`<li><a href="#subjects">${s.ar}</a></li>`).join('');
 $('#gh').href=CONFIG.github; $('#yr').textContent=new Date().getFullYear();
 
 /* ================= رسم المركز في الواجهة ================= */
 (function(){
-  const svg=$('#hub'),cx=200,cy=200,R=140;let h='';
+  const svg=$('#hub'),cx=200,cy=200,R=146;let h='';
   SUBJECTS.forEach((s,i)=>{
     const a=-Math.PI/2-(2*Math.PI*i/SUBJECTS.length),x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);
     h+=`<line class="ln" x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"/>`;
